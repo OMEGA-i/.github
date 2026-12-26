@@ -29,8 +29,8 @@ In the concept film, the humanoid is already carrying the book. At **00:21**, th
 | 03 · [Multimodal Parallel Generators](https://omega-i.github.io/en/reports/multimodal-parallel-generators/) | Speech · Qwen3-TTS / Motion · SeMoCo / Video · Cosmos 3 Edge (training only) |
 | 04 · [SeMoCo](https://omega-i.github.io/en/blog/codec-and-generation/) | [Code](https://github.com/OMEGA-i/SeMoCo) · [Paper](https://arxiv.org/abs/2608.24334) · [Weights](https://huggingface.co/poisonousID/SeMoCo) |
 | 05 · [Joystick](https://omega-i.github.io/en/reports/joystick/) | [Code](https://github.com/OMEGA-i/Joystick) · [Interactive demo](https://omega-i.github.io/Joystick/) |
-| 06 · [SuperMimicKit](https://omega-i.github.io/en/reports/supermimickit/) | [Code](https://github.com/OMEGA-i/SuperMimicKit) · [UMR](https://github.com/OMEGA-i/UMR) · [MotionViewer](https://github.com/OMEGA-i/MotionViewer) |
-| 07 · [OMEGA-PlayGround](https://omega-i.github.io/en/blog/simulation-data/) | [Code](https://github.com/OMEGA-i/PlayGround) · [Interactive demo](https://omega-i.github.io/en/projects/playground/) |
+| 06 · [SuperMimicKit](https://omega-i.github.io/en/reports/supermimickit/) | [Code](https://github.com/OMEGA-i/SuperMimicKit) · [Interactive demo](https://omega-i.github.io/SuperMimicKit/) · [UMR](https://github.com/OMEGA-i/UMR) · [MotionViewer](https://github.com/OMEGA-i/MotionViewer) |
+| 07 · [OmegaPlayground](https://omega-i.github.io/en/blog/simulation-data/) | [Code](https://github.com/OMEGA-i/PlayGround) · [Interactive demo](https://omega-i.github.io/PlayGround/) |
 
 ## What we evaluated
 
