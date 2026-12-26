@@ -10,7 +10,7 @@ We work to advance general-purpose embodied intelligence. We study how humanoids
 
 **Behavior is the language of embodied intelligence.**
 
-BehaviorGPT models human behavior as a whole. First-person vision, speech and dialogue history inform a shared plan for what to say and how to act across interaction, mobility and manipulation.
+BehaviorGPT models human behavior as a whole. First-person vision, speech and dialogue history inform a shared plan for what to say and how to act across interaction, navigation and manipulation.
 
 [![A humanoid holding a blue book as the plan changes from handover to placement by the sofa](./assets/a3.webp)](https://omega-i.github.io/en/#behaviorgpt)
 
