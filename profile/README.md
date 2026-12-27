@@ -16,7 +16,7 @@ BehaviorGPT models human behavior as a whole. First-person vision, speech and di
 
 > “Wait. Leave it by the sofa instead.”
 
-In the concept film, the humanoid is already carrying the book. At **00:21**, the destination changes. At **00:33**, “a little softer” refers to the lamp it just switched on. Both requests depend on remembering what happened a moment earlier.
+In the concept film, the humanoid is already carrying the book. At **00:29**, the destination changes. At **00:41**, “a little softer” refers to the lamp it just switched on. Both requests depend on remembering what happened a moment earlier.
 
 **OMEGA 研究人形机器人如何在行动中持续理解人的意图。** 在概念短片里，人形机器人捧着书，听到新指令后改变方向，再根据一句“暗一点”调节刚打开的灯。BehaviorGPT 让语音和全身动作共享同一份计划，研究机器人如何边听、边回应、边调整行动。
 
@@ -24,13 +24,13 @@ In the concept film, the humanoid is already carrying the book. At **00:21**, th
 
 | Report | Research and resources |
 | --- | --- |
-| 01 · [Why BehaviorGPT?](https://omega-i.github.io/en/blog/behaviorgpt/) | [Watch the 42-second concept film](https://omega-i.github.io/en/#behaviorgpt) |
+| 01 · [Why BehaviorGPT?](https://omega-i.github.io/en/reports/behaviorgpt/) | [Watch the 50-second concept film](https://omega-i.github.io/en/#behaviorgpt) |
 | 02 · [Omni Thinker](https://omega-i.github.io/en/reports/omni-thinker/) | Multimodal reasoning and streaming responses |
 | 03 · [Multimodal Parallel Generators](https://omega-i.github.io/en/reports/multimodal-parallel-generators/) | Speech · Qwen3-TTS / Motion · SeMoCo / Video · Cosmos 3 Edge (training only) |
-| 04 · [SeMoCo](https://omega-i.github.io/en/blog/codec-and-generation/) | [Code](https://github.com/OMEGA-i/SeMoCo) · [Paper](https://arxiv.org/abs/2608.24334) · [Weights](https://huggingface.co/poisonousID/SeMoCo) |
+| 04 · [SeMoCo](https://omega-i.github.io/en/reports/semoco/) | [Code](https://github.com/OMEGA-i/SeMoCo) · [Paper](https://arxiv.org/abs/2608.24334) · [Weights](https://huggingface.co/poisonousID/SeMoCo) |
 | 05 · [Ω-Steer](https://omega-i.github.io/en/reports/omega-steer/) | [Code](https://github.com/OMEGA-i/OmegaSteer) · [Interactive demo](https://omega-i.github.io/OmegaSteer/) |
 | 06 · [Ω-Tracker](https://omega-i.github.io/en/reports/omega-tracker/) | [Code](https://github.com/OMEGA-i/OmegaTracker) · [Interactive demo](https://omega-i.github.io/OmegaTracker/) |
-| 07 · [Ω-Playground](https://omega-i.github.io/en/blog/simulation-data/) | [Code](https://github.com/OMEGA-i/OmegaPlayground) · [Interactive demo](https://omega-i.github.io/OmegaPlayground/) |
+| 07 · [Ω-Playground](https://omega-i.github.io/en/reports/omega-playground/) | [Code](https://github.com/OMEGA-i/OmegaPlayground) · [Interactive demo](https://omega-i.github.io/OmegaPlayground/) |
 
 ## What we evaluated
 
