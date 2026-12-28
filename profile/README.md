@@ -1,6 +1,6 @@
 # Omni Embodied Generalist AI (OMEGA) Team
 
-### In step with you.
+### Built to live and evolve alongside us.
 
 We work to advance general-purpose embodied intelligence. We study how humanoids can understand people, act autonomously and learn through interaction.
 
